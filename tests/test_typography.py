@@ -14,6 +14,9 @@ from typography import printed, tidy, typographic
         ("\"'Hosanna!' they cried\"", "“‘Hosanna!’ they cried”"),
         ('saying—"Come"', "saying—“Come”"),
         ("(“Come and see”)", "(“Come and see”)"),
+        ("father and mother.' \" And he said", "father and mother.’” And he said"),
+        ("he said, \"'Rejoice.' \"", "he said, “‘Rejoice.’”"),
+        ("He said, \" 'Hosanna,' they cried.\"", "He said, “ ‘Hosanna,’ they cried.”"),
     ],
 )
 def test_quotes(text, expected):

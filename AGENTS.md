@@ -65,7 +65,7 @@ Notes:
   - `test_commemorations.py`: the saints and feasts from the archive, in order, and which Chant Stand hymn each archived Sunday's goarch.org hymns match (a table checked by hand), mode numbers, reading old Sundays from `archive/`, a bot-checked saint page, and titles saved before (on a made-up history in `tmp_path`).
   - `test_sunday.py`: the fetch pipeline (one source failing, bot-check pages, keeping what a failed download sent) and the readings editor's load/save.
   - `test_backup.py`: what goes into the backup zip, and remembering the last download.
-  - `test_typography.py`: curly quotes (nested, after a dash) and single spaces, as printed.
+  - `test_typography.py`: curly quotes (nested, after a dash, nested closing quotes spaced apart) and single spaces, as printed.
   - `test_parish.py`: parish settings: only changes are stored, defaults fill in missing or unreadable ones, typographic quotes, put back the original, undo, history limit, the QR code and uploaded images.
   - `test_manual.py`: `manual.yaml` reading, the template and its carry-over from last week, the "Fr." and "p." prefixes, suggestions, and that `data/hymns.yaml` agrees with the hymnal index.
   - `test_render.py`: every snapshot Sunday renders to a 2-page booklet with typst-py, and its preview pictures match the hashes in `tests/snapshots/<date>/previews.sha256` (a failure says where the new pictures are; `UPDATE_SNAPSHOTS=1` accepts an intended change, and check the pictures before you do); re-render only when an input changes; long hymn titles print in short form (read back with `typst.query` on the `<hymn-title>` metadata); settings with Typst-special characters, any number of contacts, no website, a new logo, and an overflowing welcome text.

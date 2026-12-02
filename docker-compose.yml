@@ -1,3 +1,6 @@
+# Fixed so the volume names (goarch-bulletin-builder_state, ..._archive) don't depend on the folder name.
+name: goarch-bulletin-builder
+
 services:
   app:
     build: .

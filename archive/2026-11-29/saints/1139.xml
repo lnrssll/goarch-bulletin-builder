@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<saintfeast>
+	<title>13th Sunday of Luke</title>
+	<contentid>1139</contentid>
+	<displaydate>November 29</displaydate>
+	<date>11/29/2026</date>
+	<month>11</month>
+	<day>29</day>
+	<language>en</language>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<classification>5</classification>
+	<icons>
+		<icon id="1" source="goa">
+			<filepath>october/18_lukewriting.jpg</filepath>
+			<url>http://onlinechapel.goarch.org/images/october/18_lukewriting.jpg</url>
+			<copyright>Greek Orthodox Archdiocese of America</copyright>
+		</icon>
+	</icons>
+	<lectionary>
+	<lectionaryreading type="G">
+		<type>G</type>
+		<title>Luke 18:18-27</title>
+		<shorttitle>Lk. 18:18-27</shorttitle>
+		<id>252</id>
+		<url>http://onlinechapel.goarch.org/lectionary.asp?type=gospel&amp;code=252&amp;event=1139</url>
+	</lectionaryreading>
+	</lectionary>
+	<readings></readings><hymns></hymns>
+</saintfeast>

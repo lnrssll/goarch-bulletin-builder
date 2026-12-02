@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<onlinechapel>
+	<feedtype>daily</feedtype>
+	<date>11/29/2026</date>
+	<formatteddate>Sunday, November 29, 2026</formatteddate>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<icon source='ths'>http://onlinechapel.goarch.org/images/small/andrewap.jpg</icon>
+	<fasting>Fast Day (Fish Allowed)</fasting>
+	<tone>Tone One</tone>
+	<eothinon>4</eothinon>
+	<readings>		<reading id="340">
+			<type>MG</type>
+			<typebb>mg</typebb>
+			<event>1900</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=MG&amp;code=340&amp;event=1900&amp;date=11/29/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=MG&amp;code=340&amp;event=1900&amp;date=11/29/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>Luke 24:1-12</title>
+				<shorttitle>Luke 24:1-12</shorttitle>
+				<clip>On the first day of the week, at early dawn, the women went to the tomb, taking the spices which they had prepared</clip>
+				<body>Full Orthros Gospel Reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+		<reading id="199">
+			<type>E</type>
+			<typebb>epistle</typebb>
+			<event>2967</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=E&amp;code=199&amp;event=2967&amp;date=11/29/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=E&amp;code=199&amp;event=2967&amp;date=11/29/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>St. Paul's Letter to the Ephesians 5:8-19</title>
+				<shorttitle>St. Paul's Letter to the Ephesians 5:8-19</shorttitle>
+				<clip>Brethren, walk as children of light for the fruit of light is found in all that is good and right and true, and</clip>
+				<body>Epistle Full Reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+		<reading id="252">
+			<type>G</type>
+			<typebb>gospel</typebb>
+			<event>1139</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=G&amp;code=252&amp;event=1139&amp;date=11/29/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=G&amp;code=252&amp;event=1139&amp;date=11/29/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>Luke 18:18-27</title>
+				<shorttitle>Luke 18:18-27</shorttitle>
+				<clip>At that time, a ruler came to Jesus and asked him, "Good Teacher, what shall I do to inherit eternal</clip>
+				<body>Gospel Full reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+</readings>
+	<lectionarytitle>13th Sunday of Luke</lectionarytitle>
+	<saintsfeasts>
+	<saintfeast>
+		<title>13th Sunday of Luke</title>
+		<id>1139</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=1139&amp;PCode=13LS&amp;D=S&amp;date=11/29/2026</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=1139&amp;PCode=13LS&amp;D=S&amp;date=11/29/2026</publicurl>
+		<classification>5</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Paramonus, Philumenus, and their 370 Companion Martyrs in Bithynia</title>
+		<id>315</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=315</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=315</publicurl>
+		<classification>10</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Our Righteous Father Nicholas, Archbishop of Thessolonica</title>
+		<id>773</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=773</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=773</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Hieromartyr Dionysios, Bishop of Corinth</title>
+		<id>623</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=623</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=623</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Phaedrus the Martyr</title>
+		<id>2689</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=2689</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=2689</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Philoumenos the New Hieromartyr of Jacob's Well</title>
+		<id>3043</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=3043</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=3043</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	</saintsfeasts>
+</onlinechapel>

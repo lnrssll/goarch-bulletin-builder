@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<saintfeast>
+	<title>Paramon &amp; his 370 Companion Martyrs in Bithynia</title>
+	<contentid>315</contentid>
+	<displaydate>November 29</displaydate>
+	<date>11/29</date>
+	<month>11</month>
+	<day>29</day>
+	<language>en</language>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<classification>10</classification>
+	<icons>
+		<icon id="1" source="x">
+			<filepath>small/allsaint.jpg</filepath>
+			<url>http://onlinechapel.goarch.org/images/small/allsaint.jpg</url>
+			<copyright></copyright>
+		</icon>
+	</icons>
+	<lectionary>
+	<lectionaryreading type="E">
+		<type>E</type>
+		<title>St. Paul's Letter to the Romans 8:14-21</title>
+		<shorttitle>Romans 8:14-21</shorttitle>
+		<id>294</id>
+		<url>http://onlinechapel.goarch.org/lectionary.asp?type=epistle&amp;code=294&amp;event=315</url>
+	</lectionaryreading>
+	</lectionary>
+	<readings>
+		<translation xml:lang="en" lang="en" source="htm">
+			<title>Reading</title>
+			<shorttitle>Reading</shorttitle>
+			<body><![CDATA[<p>Saint Paramonus contested for piety's sake during the reign of Decius, in the year 250. A ruler named Aquilinus, seeking relief from a bodily malady, visited a certain therapeutic hot spring. He brought with him captive Christians from Nicomedia, and commanded them to offer sacrifice in the temple of Isis. When they refused, he had them all slaughtered, to the number of 370. Saint Paramonus, beholding their murder, boldly cried out against such an act of ungodliness. When Aquilinus heard this, he sent men to take the Saint. Some smote him with spears, others pierced his tongue and body with sharp reeds, until he died.</p><p>Saint Philumenus' contest in martyrdom took place during the reign of Aurelian, in the year 270. Coming from Lycaonia, he was conveying a load of wheat into Galatia when he was denounced as a Christian to Felix, Governor of Ancyra. Nails were driven into his hands, feet, and head, and he was commanded to run. While running in the road, he fell and gave up his holy soul into the hands of God.</p>]]></body>
+			<copyright>Holy Transfiguration Monastery - Brookline, MA</copyright>
+		</translation>
+	</readings><hymns>		<hymn>
+			<type>apolytikion</type>
+			<title>Apolytikion of Martyrs Paramonos &amp; Philumenos in the Fourth Tone</title>
+			<shorttitle>Apolytikion of Martyrs Paramonos &amp; Philumenos</shorttitle>
+			<tone>Fourth Tone</tone>
+			<translation xml:lang="en" lang="en" source="htm">
+				<body>Thy Martyrs, O Lord, in their courageous contest for Thee received as the prize the crowns of incorruption and life from Thee, our immortal God. For since they possessed Thy strength, they cast down the tyrants and wholly destroyed the demons' strengthless presumption. O Christ God, by their prayers, save our souls, since Thou art merciful.</body>
+				<copyright>Holy Transfiguration Monastery</copyright>
+			</translation>
+		</hymn>
+		<hymn>
+			<type>kontakion</type>
+			<title>Kontakion of Martyrs Paramonos &amp; Philumenos in the Second Tone</title>
+			<shorttitle>Kontakion of Martyrs Paramonos &amp; Philumenos</shorttitle>
+			<tone>Second Tone</tone>
+			<translation xml:lang="en" lang="en" source="htm">
+				<body>Enlisted by Christ through faith and through your fervent love, ye cut down the ranks of all the wicked enemies; and upon receiving the crown of vict'ry, O wise Paramonus and most godly Philumenus, ye dwell now together with Angel's hosts.</body>
+				<copyright>Holy Transfiguration Monastery</copyright>
+			</translation>
+		</hymn>
+</hymns>
+</saintfeast>

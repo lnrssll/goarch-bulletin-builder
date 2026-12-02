@@ -66,6 +66,15 @@ SAME_HYMNS = {
         "For the Saints": ["Apolytikion of Martyrs Gouria, Shamuna, and Habib"],
         "Kontakion": [],
     },
+    "2026-11-22": {
+        "Resurrectional Apolytikion": [],
+        "Apolytikion of the Feast": ["Apolytikion of Afterfeast of the Entry of the Theotokos"],
+        "Kontakion": [],
+    },
+    "2026-11-29": {
+        "Resurrectional Apolytikion": [],
+        "Kontakion": [],
+    },
 }
 
 

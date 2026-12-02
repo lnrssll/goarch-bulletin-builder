@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<onlinechapel>
+	<feedtype>daily</feedtype>
+	<date>11/22/2026</date>
+	<formatteddate>Sunday, November 22, 2026</formatteddate>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<icon source='ths'>http://onlinechapel.goarch.org/images/small/vmentrnc.jpg</icon>
+	<fasting>Fast Day (Fish Allowed)</fasting>
+	<tone>Plagal of the Fourth Tone</tone>
+	<eothinon>3</eothinon>
+	<readings>		<reading id="413">
+			<type>MG</type>
+			<typebb>mg</typebb>
+			<event>1899</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=MG&amp;code=413&amp;event=1899&amp;date=11/22/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=MG&amp;code=413&amp;event=1899&amp;date=11/22/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>Mark 16:9-20</title>
+				<shorttitle>Mark 16:9-20</shorttitle>
+				<clip>When Jesus rose early on the first day of the week, he appeared first to Mary Magdalene, from whom he had cast seven demons</clip>
+				<body>Full Orthros Gospel Reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+		<reading id="191">
+			<type>E</type>
+			<typebb>epistle</typebb>
+			<event>2960</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=E&amp;code=191&amp;event=2960&amp;date=11/22/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=E&amp;code=191&amp;event=2960&amp;date=11/22/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>St. Paul's Letter to the Ephesians 4:1-7</title>
+				<shorttitle>St. Paul's Letter to the Ephesians 4:1-7</shorttitle>
+				<clip>Brethren, I, a prisoner for the Lord, beg you to lead a life worthy of the calling to which you have</clip>
+				<body>Epistle Full Reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+		<reading id="224">
+			<type>G</type>
+			<typebb>gospel</typebb>
+			<event>992</event>
+			<url>http://onlinechapel.goarch.org/lectionary.asp?type=G&amp;code=224&amp;event=992&amp;date=11/22/2026</url>
+			<publicurl>http://www.goarch.org/chapel/lectionary?type=G&amp;code=224&amp;event=992&amp;date=11/22/2026</publicurl>
+			<translation xml:lang="en" lang="en">
+				<title>Luke 12:16-21</title>
+				<shorttitle>Luke 12:16-21</shorttitle>
+				<clip>The Lord said this parable: "The land of a rich man brought forth plentifully; and he thought to</clip>
+				<body>Gospel Full reading</body>
+				<language>en</language>
+			</translation>
+		</reading>
+</readings>
+	<lectionarytitle>9th Sunday of Luke</lectionarytitle>
+	<saintsfeasts>
+	<saintfeast>
+		<title>9th Sunday of Luke</title>
+		<id>992</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=992&amp;PCode=9LS&amp;D=S&amp;date=11/22/2026</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=992&amp;PCode=9LS&amp;D=S&amp;date=11/22/2026</publicurl>
+		<classification>5</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Archippus the Apostle, Philemon the Apostle &amp; his wife, Apphia, Onesimos the Disciple of Paul</title>
+		<id>302</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=302</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=302</publicurl>
+		<classification>10</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Holy Martyr Cecilia and those with her</title>
+		<id>772</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=772</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=772</publicurl>
+		<classification>10</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Afterfeast of the Entry of the Theotokos into the Temple</title>
+		<id>301</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=301</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=301</publicurl>
+		<classification>10</classification>
+		<moreinfo>1</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Kallistos Xanthopoulos, Patriarch of Constantinople</title>
+		<id>2615</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=2615</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=2615</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Anthimos, President of Crete</title>
+		<id>2592</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=2592</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=2592</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	<saintfeast>
+		<title>Righteous Jacob of Evia</title>
+		<id>2786</id>
+		<url>http://onlinechapel.goarch.org/saints.asp?contentid=2786</url>
+		<publicurl>http://www.goarch.org/chapel/saints?contentid=2786</publicurl>
+		<classification>10</classification>
+		<moreinfo>0</moreinfo>
+	</saintfeast>
+	</saintsfeasts>
+</onlinechapel>

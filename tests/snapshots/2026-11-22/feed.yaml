@@ -1,0 +1,26 @@
+alleluia_page_break: true
+epistle_page_url: http://onlinechapel.goarch.org/lectionary.asp?type=E&code=191&event=2960&date=11/22/2026
+font_size_pt: 10
+formatted_date: November 22, 2026
+gospel_page_break: false
+gospel_page_url: http://onlinechapel.goarch.org/lectionary.asp?type=G&code=224&event=992&date=11/22/2026
+icon_filename: vmentrnc.jpg
+icon_src: http://onlinechapel.goarch.org/images/small/vmentrnc.jpg
+icon_title: ''
+layout: split_before_alleluia
+layout_override: null
+lectionary_title: 9th Sunday of Luke
+page_fill:
+- 0.661
+- 0.789
+saint_and_feast_urls:
+- http://onlinechapel.goarch.org/saints.asp?contentid=992&PCode=9LS&D=S&date=11/22/2026
+- http://onlinechapel.goarch.org/saints.asp?contentid=302
+- http://onlinechapel.goarch.org/saints.asp?contentid=772
+- http://onlinechapel.goarch.org/saints.asp?contentid=301
+- http://onlinechapel.goarch.org/saints.asp?contentid=2615
+- http://onlinechapel.goarch.org/saints.asp?contentid=2592
+- http://onlinechapel.goarch.org/saints.asp?contentid=2786
+size_override_pt: null
+text_size_factor: 100.0
+

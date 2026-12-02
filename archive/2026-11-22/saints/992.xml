@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<saintfeast>
+	<title>9th Sunday of Luke</title>
+	<contentid>992</contentid>
+	<displaydate>November 22</displaydate>
+	<date>11/22/2026</date>
+	<month>11</month>
+	<day>22</day>
+	<language>en</language>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<classification>5</classification>
+	<icons>
+		<icon id="1" source="goa">
+			<filepath>october/18_lukewriting.jpg</filepath>
+			<url>http://onlinechapel.goarch.org/images/october/18_lukewriting.jpg</url>
+			<copyright>Greek Orthodox Archdiocese of America</copyright>
+		</icon>
+	</icons>
+	<lectionary>
+	<lectionaryreading type="G">
+		<type>G</type>
+		<title>Luke 12:16-21</title>
+		<shorttitle>Lk. 12:16-21</shorttitle>
+		<id>224</id>
+		<url>http://onlinechapel.goarch.org/lectionary.asp?type=gospel&amp;code=224&amp;event=992</url>
+	</lectionaryreading>
+	</lectionary>
+	<readings></readings><hymns></hymns>
+</saintfeast>

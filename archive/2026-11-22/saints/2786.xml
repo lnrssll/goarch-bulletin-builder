@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<saintfeast>
+	<title>Righteous Jacob of Evia</title>
+	<contentid>2786</contentid>
+	<displaydate>November 22</displaydate>
+	<date>11/22</date>
+	<month>11</month>
+	<day>22</day>
+	<language>en</language>
+	<typikon>Constantinopolitan</typikon>
+	<calendar>new</calendar>
+	<classification>10</classification>
+	<icons>
+		<icon id="1" source="x">
+			<filepath>small/allsaint.jpg</filepath>
+			<url>http://onlinechapel.goarch.org/images/small/allsaint.jpg</url>
+			<copyright></copyright>
+		</icon>
+	</icons>
+	<lectionary>
+	</lectionary>
+	<readings></readings><hymns></hymns>
+</saintfeast>

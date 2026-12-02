@@ -1,0 +1,25 @@
+alleluia_page_break: true
+epistle_page_url: http://onlinechapel.goarch.org/lectionary.asp?type=E&code=199&event=2967&date=11/29/2026
+font_size_pt: 9.9
+formatted_date: November 29, 2026
+gospel_page_break: false
+gospel_page_url: http://onlinechapel.goarch.org/lectionary.asp?type=G&code=252&event=1139&date=11/29/2026
+icon_filename: andrewap.jpg
+icon_src: http://onlinechapel.goarch.org/images/small/andrewap.jpg
+icon_title: ''
+layout: split_before_alleluia
+layout_override: null
+lectionary_title: 13th Sunday of Luke
+page_fill:
+- 0.869
+- 0.96
+saint_and_feast_urls:
+- http://onlinechapel.goarch.org/saints.asp?contentid=1139&PCode=13LS&D=S&date=11/29/2026
+- http://onlinechapel.goarch.org/saints.asp?contentid=315
+- http://onlinechapel.goarch.org/saints.asp?contentid=773
+- http://onlinechapel.goarch.org/saints.asp?contentid=623
+- http://onlinechapel.goarch.org/saints.asp?contentid=2689
+- http://onlinechapel.goarch.org/saints.asp?contentid=3043
+size_override_pt: null
+text_size_factor: 99.0
+
